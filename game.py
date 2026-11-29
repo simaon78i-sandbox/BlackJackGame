@@ -7,18 +7,15 @@ def play_turn(player,deck):
     hand = player["player cards"]
     cards.make_draw(hand,deck)
     last_drew = player["player cards"][-1]
-    print(f"You drew: {last_drew if last_drew!= 11 else "A"}")
-    if calculate_sum(hand)>21:
-        check_for_ace(hand)
+    print(f"You drew: {last_drew}")
+    calculate_sum(hand)
 
-
-def check_for_ace(hand):
-    if "A" in hand:
-        hand.pop(hand.index("A"))
-        hand.append(1)
 
 def calculate_sum(hand):
     if "A" in hand:
-        return sum(hand[:hand.index("A")]+hand[hand.index("A")+1:])\
+        current_sum = sum(hand[:hand.index("A")]+hand[hand.index("A")+1:])\
             +11*hand.count("A")
+        if current_sum>21:
+            return current_sum - 10*hand.count("A")
+        return current_sum
     return sum(hand)

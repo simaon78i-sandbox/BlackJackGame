@@ -8,8 +8,7 @@ def play_player(player,deck):
     while user_choice!="s" and game.calculate_sum(player["player cards"])<=21:
         user_choice = input(f"""
 Your hand: {" ".join(str(val) for val in player["player cards"])} | Total: {game.calculate_sum(player["player cards"])}
-Draw or stand? [d/s]:
-            """)
+Draw or stand? [d/s]:""")
         if user_choice=="d":
             game.play_turn(player,deck)
         elif user_choice!= "s":
@@ -44,4 +43,7 @@ def play_game():
 
 
 if __name__=="__main__":
-    play_game()
+    try:
+        play_game()
+    except KeyboardInterrupt:
+        print("\nGoodbye :)")

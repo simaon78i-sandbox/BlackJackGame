@@ -1,6 +1,10 @@
 ## This is a simple project that simulate BlackJack Game
 
-### the rules: out of 21 the player that get's closest value to 21 is the winner (ace can be 11 or 1 by your choice)
+### the rules: out of 21 the player that get's 
+### closest value to 21 is the winner 
+### (ace can be 11 or 1 by your choice)
+
+Link to watch the game: [Watch Video](https://www.youtube.com/watch?v=8TgWLwy0rC4)
 
 ## instructions: to clone the project use:
 

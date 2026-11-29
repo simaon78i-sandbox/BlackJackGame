@@ -1,5 +1,6 @@
 import cards
 import game
+import storage
 
 def play_player(player,deck):
     
@@ -40,8 +41,25 @@ def play_game():
         print("You win!")
     else:
         print("Draw")
+    storage.load_data({"game number": get_game_number(), "player score": player_score, "computer score": computer_score})
+    while (user_choice := input("want to watch the history of the games? [y/n]")) not in ["y","n"]:
+        print("Invalid format!!") 
+    if user_choice=="y":
+        data = storage.fetch_data()
+        display_data(data)
 
+def display_data(data):
+    print("=== Game History ===")
+    for game in data:
+        print(f"Game {game['game number']}: Player score: {game['player score']} | Computer score: {game['computer score']}")
 
+def get_game_number():
+    data = storage.fetch_data()
+    if len(data)==0:
+        return 1
+    else:
+        return data[-1]["game number"]+1
+    
 if __name__=="__main__":
     try:
         play_game()

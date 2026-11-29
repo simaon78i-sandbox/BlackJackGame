@@ -1,1 +1,42 @@
-[{"game number": 1, "player score": 21, "computer score": 21}, {"game number": 2, "player score": 22, "computer score": 21}, {"game number": 3, "player score": 29, "computer score": 23}, {"game number": 4, "player score": 23, "computer score": 18}, {"game number": 5, "player score": 25, "computer score": 19}, {"game number": 6, "player score": 23, "computer score": 18}, {"game number": 7, "player score": 26, "computer score": 18}]
+[
+  {
+    "game number": 1,
+    "player score": 21,
+    "computer score": 21
+  },
+  {
+    "game number": 2,
+    "player score": 22,
+    "computer score": 21
+  },
+  {
+    "game number": 3,
+    "player score": 29,
+    "computer score": 23
+  },
+  {
+    "game number": 4,
+    "player score": 23,
+    "computer score": 18
+  },
+  {
+    "game number": 5,
+    "player score": 25,
+    "computer score": 19
+  },
+  {
+    "game number": 6,
+    "player score": 23,
+    "computer score": 18
+  },
+  {
+    "game number": 7,
+    "player score": 26,
+    "computer score": 18
+  },
+  {
+    "game number": 8,
+    "player score": 23,
+    "computer score": 18
+  }
+]

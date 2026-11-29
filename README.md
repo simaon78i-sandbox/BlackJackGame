@@ -4,7 +4,7 @@
 ### closest value to 21 is the winner 
 ### (ace can be 11 or 1 by your choice)
 
-Link to watch the game:<a href= https://www.youtube.com/watch?v=8TgWLwy0rC4 target ="blank">Watch Video</a>
+Link to watch the game:<a href= "https://www.youtube.com/watch?v=8TgWLwy0rC4" target ="_blank">Watch Video</a>
 
 ## instructions: to clone the project use:
 
